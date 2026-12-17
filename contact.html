@@ -22,14 +22,14 @@
     <h2>Contact Me </h2>
     <p>Please fill in the form below to send a massage or inquiry</p>
 
-    <form action="#" method="post">
+    <form id="contactForm" action="#" method="post">
         <label for="fullname">Full Name:</label>
-        <input type="text" id="fullname" name="fullname" placeholder="Suknattra" required>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
 
         <label for="email">Email Address:</label>
-        <input type="email" id="email" name="email" placeholder="nattra8939@gmail.com" required>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
          <label for="phone">Phone Number:</label>
-<input type="tel" id="phone" name="phone" placeholder="013-7519775">
+<input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
         <label for="purpose">Purpose of Contact:</label>
         <select id="purpose" name="purpose">
         <option value="general">General Inquiry</option>
@@ -40,24 +40,31 @@
         <label for="message">Message:</label>
         <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
         
-        <button type="submit class="btn-submit">Send Message</button>
+        <button type="submit" class="btn-submit">Send Message</button>
         <button type="reset" class="btn-reset">Clear Form</button>
+        <div id="formMessage"></div>
         </form>
         </section>
 
         <section>
+
+    <!-- 3. DIRECT CONTACT SECTION -->
+ <section>
   <h2>Direct Contact Information</h2>
   <ul>
     <li>Location: Pendang, Kedah</li>
     <li>Student Email: nattra8939@gmail.com</li>
-    <li>GitHub: <a href="https://github.com/Suknattra/my-profileSuk">github.com/username-kau</a></li>
-    <li>LinkedIn: <a href="https://suknattra.github.io/my-profileSuk/">linkedin.com/in/username-kau</a></li>
+    <li>GitHub: <a href="https://github.com/Suknattra/my-profileSuk">github.com/Suknattra</a></li>
+    <li>LinkedIn: <a href="https://suknattra.github.io/my-profileSuk/">linkedin.com/in/Suknattra</a></li>
   </ul>
 </section>
 
-        <!-- FOOTER -->
+        <!-- 4. FOOTER -->
          <footer>
             <p>&copy; 2026 Student Name. All Rights Reserved.</p>
         </footer>
+
+        <!-- Link to External JavaScript-->
+        <script src="script.js"></script>
 </body>
 </html>
